@@ -1,0 +1,258 @@
+{
+	"advanced_electronics": [{   
+			"Text": {"Rus": {"Name": "Promïslennïe Mikrochemï","Desc": ""},
+			         "Eng": {"Name": "Advanced Electronics","Desc": ""}}
+		}],
+	"advanced_details": [{   
+			"Text": {"Rus": {"Name": "Promïslennïe Detali","Desc": ""},
+			         "Eng": {"Name": "Advanced Detalis","Desc": ""}}
+		}],
+	"ai": [{   
+			"Text": {"Rus": {"Name": "Modylç II","Desc": ""},
+			         "Eng": {"Name": "AI Module","Desc": ""}}
+		}],
+	"alcohol": [{   
+			"Text": {"Rus": {"Name": "Cpirt","Desc": ""},
+			         "Eng": {"Name": "Alcohol","Desc": ""}}
+		}],
+	"alien_blood": [{   
+			"Text": {"Rus": {"Name": "Krovç Priselçqev","Desc": ""},
+			         "Eng": {"Name": "Alien Blood","Desc": ""}}
+		}],
+	"alien_meat": [{   
+			"Text": {"Rus": {"Name": "Mæco Priselçqev","Desc": ""},
+			         "Eng": {"Name": "Alien Meat","Desc": ""}}
+		}],
+	"aluminum": [{   
+			"Text": {"Rus": {"Name": "Aluminiw","Desc": ""},
+			         "Eng": {"Name": "Aluminium","Desc": ""}}
+		}],
+	"ammo": [{   
+			"Text": {"Rus": {"Name": "Patronï","Desc": ""},
+			         "Eng": {"Name": "Ammo","Desc": ""}}
+		}],
+	"antibiotics": [{   
+			"Text": {"Rus": {"Name": "Antibiotiki","Desc": ""},
+			         "Eng": {"Name": "Antibiotics","Desc": ""}}
+		}],
+	"antimater": [{   
+			"Text": {"Rus": {"Name": "Antimateriæ","Desc": ""},
+			         "Eng": {"Name": "Antimatter","Desc": ""}}
+		}],
+	"battery": [{   
+			"Text": {"Rus": {"Name": "Batareæ","Desc": ""},
+			         "Eng": {"Name": "Battery","Desc": ""}}
+		}],
+	"blade": [{   
+			"Text": {"Rus": {"Name": "Lezvie","Desc": ""},
+			         "Eng": {"Name": "Blade","Desc": ""}}
+		}],
+	"blood": [{   
+			"Text": {"Rus": {"Name": "Krovç","Desc": ""},
+			         "Eng": {"Name": "Blood","Desc": ""}}
+		}],
+	"bone": [{   
+			"Text": {"Rus": {"Name": "Koctç","Desc": ""},
+			         "Eng": {"Name": "Bone","Desc": ""}}
+		}],
+	"brass": [{   
+			"Text": {"Rus": {"Name": "Latynç","Desc": ""},
+			         "Eng": {"Name": "Brass","Desc": ""}}
+		}],
+	"brick": [{   
+			"Text": {"Rus": {"Name": "Kirpiái","Desc": ""},
+			         "Eng": {"Name": "Bricks","Desc": ""}}
+		}],
+	"ceramics": [{   
+			"Text": {"Rus": {"Name": "Keramika","Desc": ""},
+			         "Eng": {"Name": "Ceramics","Desc": ""}}
+		}],
+	"chemicals": [{   
+			"Text": {"Rus": {"Name": "Himikatï","Desc": ""},
+			         "Eng": {"Name": "Chemicals","Desc": ""}}
+		}],
+	"clay": [{   
+			"Text": {"Rus": {"Name": "Glina","Desc": ""},
+			         "Eng": {"Name": "Clay","Desc": ""}}
+		}],
+	"coal": [{   
+			"Text": {"Rus": {"Name": "Ygolç","Desc": ""},
+			         "Eng": {"Name": "Coal","Desc": ""}}
+		}],
+	"copper": [{   
+			"Text": {"Rus": {"Name": "Medç","Desc": ""},
+			         "Eng": {"Name": "Copper","Desc": ""}}
+		}],
+	"cpu": [{   
+			"Text": {"Rus": {"Name": "Proqeccor","Desc": ""},
+			         "Eng": {"Name": "CPU","Desc": ""}}
+		}],
+	"details": [{   
+			"Text": {"Rus": {"Name": "Detali","Desc": ""},
+			         "Eng": {"Name": "Details","Desc": ""}}
+		}],
+	"diamond": [{   
+			"Text": {"Rus": {"Name": "Almaz","Desc": ""},
+			         "Eng": {"Name": "Diamond","Desc": ""}}
+		}],
+	"dirt": [{   
+			"Text": {"Rus": {"Name": "Poáva","Desc": ""},
+			         "Eng": {"Name": "Dirt","Desc": ""}}
+		}],
+	"electronics": [{   
+			"Text": {"Rus": {"Name": "Mikrochemï","Desc": ""},
+			         "Eng": {"Name": "Electronics","Desc": ""}}
+		}],
+	"fabric": [{   
+			"Text": {"Rus": {"Name": "Tkanç","Desc": ""},
+			         "Eng": {"Name": "Cloth","Desc": ""}}
+		}],
+	"food": [{   
+			"Text": {"Rus": {"Name": "Eda","Desc": ""},
+			         "Eng": {"Name": "Food","Desc": ""}}
+		}],
+	"gas": [{   
+			"Text": {"Rus": {"Name": "Gaz","Desc": ""},
+			         "Eng": {"Name": "Gas","Desc": ""}}
+		}],
+	"gasoline": [{   
+			"Text": {"Rus": {"Name": "Benzin","Desc": ""},
+			         "Eng": {"Name": "Gasoline","Desc": ""}}
+		}],
+	"glass": [{   
+			"Text": {"Rus": {"Name": "Cteklo","Desc": ""},
+			         "Eng": {"Name": "Glass","Desc": ""}}
+		}],
+	"gold": [{   
+			"Text": {"Rus": {"Name": "Zoloto","Desc": ""},
+			         "Eng": {"Name": "Gold","Desc": ""}}
+		}],
+	"grid": [{   
+			"Text": {"Rus": {"Name": "Resëtka","Desc": ""},
+			         "Eng": {"Name": "Metal Grid","Desc": ""}}
+		}],
+	"gunpowder": [{   
+			"Text": {"Rus": {"Name": "Poroh","Desc": ""},
+			         "Eng": {"Name": "Gunpowder","Desc": ""}}
+		}],
+	"helium": [{   
+			"Text": {"Rus": {"Name": "Geliw","Desc": ""},
+			         "Eng": {"Name": "Helium","Desc": ""}}
+		}],
+	"hinge": [{   
+			"Text": {"Rus": {"Name": "Sarnir","Desc": ""},
+			         "Eng": {"Name": "Hinge","Desc": ""}}
+		}],
+	"iron": [{   
+			"Text": {"Rus": {"Name": "Jelezo","Desc": ""},
+			         "Eng": {"Name": "Iron","Desc": ""}}
+		}],
+	"lamp": [{   
+			"Text": {"Rus": {"Name": "Lampa","Desc": ""},
+			         "Eng": {"Name": "Lamp","Desc": ""}}
+		}],
+	"laser": [{   
+			"Text": {"Rus": {"Name": "Lazer","Desc": ""},
+			         "Eng": {"Name": "Laser","Desc": ""}}
+		}],
+	"leather": [{   
+			"Text": {"Rus": {"Name": "Koja","Desc": ""},
+			         "Eng": {"Name": "Leather","Desc": ""}}
+		}],
+	"living_matter": [{   
+			"Text": {"Rus": {"Name": "Jivaæ Materiæ","Desc": ""},
+			         "Eng": {"Name": "Living Matter","Desc": ""}}
+		}],
+	"magic": [{   
+			"Text": {"Rus": {"Name": "Magiáeckaæ Cila","Desc": ""},
+			         "Eng": {"Name": "Magic Power","Desc": ""}}
+		}],
+	"meat": [{   
+			"Text": {"Rus": {"Name": "Mæco","Desc": ""},
+			         "Eng": {"Name": "Meat","Desc": ""}}
+		}],
+	"neptunium": [{   
+			"Text": {"Rus": {"Name": "Neptyniw","Desc": ""},
+			         "Eng": {"Name": "Neptunium","Desc": ""}}
+		}],
+	"oil": [{   
+			"Text": {"Rus": {"Name": "Neftç","Desc": ""},
+			         "Eng": {"Name": "Oil","Desc": ""}}
+		}],
+	"organics": [{   
+			"Text": {"Rus": {"Name": "Organika","Desc": ""},
+			         "Eng": {"Name": "Organics","Desc": ""}}
+		}],
+	"paper": [{   
+			"Text": {"Rus": {"Name": "Bymaga","Desc": ""},
+			         "Eng": {"Name": "Paper","Desc": ""}}
+		}],
+	"plant": [{   
+			"Text": {"Rus": {"Name": "Ractenie","Desc": ""},
+			         "Eng": {"Name": "Plant","Desc": ""}}
+		}],
+	"plastic": [{   
+			"Text": {"Rus": {"Name": "Plactik","Desc": ""},
+			         "Eng": {"Name": "Plastic","Desc": ""}}
+		}],
+	"polyurethane": [{   
+			"Text": {"Rus": {"Name": "Porolon","Desc": ""},
+			         "Eng": {"Name": "Porolon","Desc": ""}}
+		}],
+	"quartz": [{   
+			"Text": {"Rus": {"Name": "Kvarq","Desc": ""},
+			         "Eng": {"Name": "Quartz","Desc": ""}}
+		}],
+	"rubber": [{   
+			"Text": {"Rus": {"Name": "Rezina","Desc": ""},
+			         "Eng": {"Name": "Rubber","Desc": ""}}
+		}],
+	"sand": [{   
+			"Text": {"Rus": {"Name": "Pecok","Desc": ""},
+			         "Eng": {"Name": "Sand","Desc": ""}}
+		}],
+	"steel": [{   
+			"Text": {"Rus": {"Name": "Ctalç","Desc": ""},
+			         "Eng": {"Name": "Steel","Desc": ""}}
+		}],
+	"stone": [{   
+			"Text": {"Rus": {"Name": "Kamenç","Desc": ""},
+			         "Eng": {"Name": "Stone","Desc": ""}}
+		}],
+	"sugar": [{   
+			"Text": {"Rus": {"Name": "Cahar","Desc": ""},
+			         "Eng": {"Name": "Sugar","Desc": ""}}
+		}],
+	"titanium": [{   
+			"Text": {"Rus": {"Name": "Titan","Desc": ""},
+			         "Eng": {"Name": "Titanium","Desc": ""}}
+		}],
+	"trash": [{   
+			"Text": {"Rus": {"Name": "Mycor","Desc": ""},
+			         "Eng": {"Name": "Trash","Desc": ""}}
+		}],
+	"uranium": [{   
+			"Text": {"Rus": {"Name": "Yran","Desc": ""},
+			         "Eng": {"Name": "Uranium","Desc": ""}}
+		}],
+	"virus": [{   
+			"Text": {"Rus": {"Name": "Viryc","Desc": ""},
+			         "Eng": {"Name": "Virus","Desc": ""}}
+		}],
+	"water": [{   
+			"Text": {"Rus": {"Name": "Voda","Desc": ""},
+			         "Eng": {"Name": "Water","Desc": ""}}
+		}],
+	"weapon_parts": [{   
+			"Text": {"Rus": {"Name": "Áacti Oryjiæ","Desc": ""},
+			         "Eng": {"Name": "Weapon Parts","Desc": ""}}
+		}],
+	"wires": [{   
+			"Text": {"Rus": {"Name": "Provoda","Desc": ""},
+			         "Eng": {"Name": "Wires","Desc": ""}}
+		}],
+	"wood": [{   
+			"Text": {"Rus": {"Name": "Drevecina","Desc": ""},
+			         "Eng": {"Name": "Wood","Desc": ""}}
+		}]
+}
